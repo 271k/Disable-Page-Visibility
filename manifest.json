@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Disable Page Visibility",
+  "version": "1.0",
+  "description": "Disable Page Visibility stops websites from detecting when you switch tabs or minimize your browser window. By blocking the Page Visibility API (visibilitychange and webkitvisibilitychange) and preventing blur events, it helps protect your privacy, reduces tracking based on tab visibility, and prevents unwanted page behavior when you're not actively viewing a page. The extension injects a lightweight script into pages to suppress visibilitychange, webkitvisibilitychange, and blur handlers. Key features include disabling visibility events, blocking WebKit-specific visibilitychange, and preventing blur from firing. Simple, privacy-focused, and low-overhead for a smoother browsing experience.",
+  "permissions": ["scripting"],
+  "host_permissions": ["<all_urls>"],
+  "web_accessible_resources": [
+    {
+      "resources": ["override.js"],
+      "matches": ["<all_urls>"]
+    }
+  ],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["injector.js"],
+      "run_at": "document_start",
+      "all_frames": true
+    }
+  ],
+  "homepage_url": "https://lemos.wtf",
+  "author": "lemos"
+}

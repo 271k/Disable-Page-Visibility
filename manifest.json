@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "Disable Page Visibility",
-  "version": "1.0",
-  "description": "Disable Page Visibility stops websites from detecting when you switch tabs or minimize your browser window. By blocking the Page Visibility API (visibilitychange and webkitvisibilitychange) and preventing blur events, it helps protect your privacy, reduces tracking based on tab visibility, and prevents unwanted page behavior when you're not actively viewing a page. The extension injects a lightweight script into pages to suppress visibilitychange, webkitvisibilitychange, and blur handlers. Key features include disabling visibility events, blocking WebKit-specific visibilitychange, and preventing blur from firing. Simple, privacy-focused, and low-overhead for a smoother browsing experience.",
+  "version": "1.1.0",
+  "description": "Keeps the Page Visibility API in its visible state and hides window-level blur without interfering with focus events from inputs, editors, or contenteditable elements.",
   "permissions": ["scripting"],
   "host_permissions": ["<all_urls>"],
   "web_accessible_resources": [

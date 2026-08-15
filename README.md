@@ -34,5 +34,5 @@ Only a browser-window `blur` is suppressed. Focus and blur events belonging to f
 /extension-folder
 |-- manifest.json
 |-- injector.js
-`-- override.js
+|-- override.js
 ```
